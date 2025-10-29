@@ -1,0 +1,30 @@
+{
+  "name": "claude-sdk",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx analyzeRepo.ts owner/repo main",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.22",
+    "@anthropic-ai/sdk": "^0.65.0",
+    "@browserbasehq/stagehand": "^2.5.2",
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "dotenv": "^17.2.3",
+    "pdf-ts": "^0.0.2",
+    "pg-boss": "^11.1.1",
+    "playwright": "^1.56.1",
+    "zod": "^3.25.76"
+  }
+}
